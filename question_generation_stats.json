@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-03-30T18:52:13.297164",
+  "existing_count": 1550,
+  "new_generated": 2450,
+  "total_after_merge": 4000,
+  "distribution": {
+    "types": {
+      "listening": 1630,
+      "reading": 1443,
+      "vocabulary": 927
+    },
+    "sections": {
+      "听力": 1630,
+      "阅读": 1443,
+      "词汇语法": 927
+    },
+    "difficulties": {
+      "1": 1175,
+      "2": 2020,
+      "3": 805
+    }
+  }
+}

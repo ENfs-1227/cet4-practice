@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #3b82f6;
+  --primary-dark: #2563eb;
+  --success: #10b981;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* 音频播放器样式 */
+.audio-player {
+  @apply bg-gray-100 rounded-lg p-4 mb-4;
+}
+
+.audio-controls {
+  @apply flex items-center gap-4;
+}
+
+.audio-progress {
+  @apply flex-1 h-2 bg-gray-300 rounded-full overflow-hidden cursor-pointer;
+}
+
+.audio-progress-bar {
+  @apply h-full bg-blue-600 transition-all;
+}
